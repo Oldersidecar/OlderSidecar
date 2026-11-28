@@ -1,0 +1,25 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#007aff",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {"class": "DepictionHeaderView", "title": "Older Sidecar"},
+        {"class": "DepictionMarkdownView", "markdown": "Old iPad or iPhone + modern Mac over USB: the Mac's screen on the iPad, a trackpad and remote, or a Dock of big buttons that open apps and press shortcuts. Needs the free Older Sidecar app on the Mac."},
+        {"class": "DepictionScreenshotsView", "itemCornerRadius": 8, "itemSize": "{256, 160}", "screenshots": [
+          {"url": "https://oldersidecar.github.io/OlderSidecar/mac/obrazky/1-older-sidecar.jpg", "accessibilityText": "Screen only"},
+          {"url": "https://oldersidecar.github.io/OlderSidecar/mac/obrazky/2-second-display.jpg", "accessibilityText": "Second display"},
+          {"url": "https://oldersidecar.github.io/OlderSidecar/mac/obrazky/3-dock.jpg", "accessibilityText": "Dock"},
+          {"url": "https://oldersidecar.github.io/OlderSidecar/mac/obrazky/4-trackpad.jpg", "accessibilityText": "Trackpad"}]},
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionHeaderView", "title": "How to install"},
+        {"class": "DepictionMarkdownView", "markdown": "1. Install the package for your iOS version. On a rootless jailbreak (palera1n, Dopamine) pick the one marked **rootless**.\n2. On the computer, download the free app and open it.\n3. Connect the cable and open Older Sidecar on both."},
+        {"class": "DepictionTableButtonView", "title": "Download for Mac", "action": "https://github.com/Oldersidecar/OlderSidecar/releases"},
+        {"class": "DepictionTableTextView", "title": "Developer", "text": "Older Sidecar"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 164}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {"url": "https://oldersidecar.github.io/OlderSidecar/mac/obrazky/1-older-sidecar.jpg", "title": "Older Sidecar", "package": "com.oldersidecar.ios11", "hideShadow": false}
+  ]
+}

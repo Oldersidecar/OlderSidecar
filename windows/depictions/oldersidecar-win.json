@@ -1,0 +1,20 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#007aff",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {"class": "DepictionHeaderView", "title": "Older Sidecar for Windows"},
+        {"class": "DepictionMarkdownView", "markdown": "Version for Windows PCs (test): the PC's screen on an old iPad or iPhone over USB or Wi-Fi, with touch. Needs the free Older Sidecar app for Windows. For a Mac, install Older Sidecar instead."},
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionHeaderView", "title": "How to install"},
+        {"class": "DepictionMarkdownView", "markdown": "1. Install the package for your iOS version. On a rootless jailbreak (palera1n, Dopamine) pick the one marked **rootless**.\n2. On the computer, download the free app and open it.\n3. Connect the cable and open Older Sidecar on both."},
+        {"class": "DepictionTableButtonView", "title": "Download for Windows", "action": "https://github.com/Oldersidecar/OlderSidecar/releases"},
+        {"class": "DepictionTableTextView", "title": "Developer", "text": "Older Sidecar"}
+      ]
+    }
+  ]
+}

@@ -3,6 +3,16 @@ Label: Older Sidecar (Windows)
 Suite: stable
 Version: 1.0
 Codename: oldersidecarwin
-Architectures: iphoneos-arm
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Older Sidecar for Windows – the PC's screen on an old iPad or iPhone
+MD5Sum:
+ b9d98bace320ffce0e6c26d44cd96d4f 4104 Packages
+ 3b841672c1b62fb0e332222f622a24f8 976 Packages.gz
+ db0021d00adb224f16566be38e1be7c4 1119 Packages.bz2
+ 6939fbd7787c7e7a68206bf5f640b047 1008 Packages.xz
+SHA256:
+ 5e75eeb9209afcd03e6791d54aa37b7536d69b9ddecadb61a5d30ddd13fe4c73 4104 Packages
+ 38b71aee9c042dc4f4d5d46bda0f47f2fcc5a198b8fdd785719c044d4a21511d 976 Packages.gz
+ 0a686478182f81f975df223728fbf1ffdd64a7e1f029e4a09c65310d8c047911 1119 Packages.bz2
+ c34291005187dd9d58a5bb397de07ebe940010959af63bec9fc2b88de038e6c8 1008 Packages.xz

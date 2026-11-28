@@ -3,6 +3,16 @@ Label: Older Sidecar
 Suite: stable
 Version: 1.0
 Codename: oldersidecar
-Architectures: iphoneos-arm
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Older Sidecar – mirror your Mac to an old iPad over USB
+MD5Sum:
+ c88b257047e2c24b238431ad9d6b9abf 3951 Packages
+ 1886e0f6ee76638690222e4f34efe988 969 Packages.gz
+ cf806fd7c48c8a298e16ebeec811a031 1129 Packages.bz2
+ e0af8d9ab550844f6f9d9d8c80c12311 1020 Packages.xz
+SHA256:
+ 6cef8c8664b2d8069f60fcefdd88ba82afdcf825bc123e88c824a415b5b1bf48 3951 Packages
+ a6db9cfefff941dcea7f30c484e4e397e21bd5067174e281b9d5d0bde541b256 969 Packages.gz
+ 2b66e8d167f3484f1c71ba45e0dae7a739bacb4577a152e641eb5d836046486d 1129 Packages.bz2
+ 857120d5c4e36e232762189a84b2a90c88375a49204d02fcd34222bdef4437aa 1020 Packages.xz
