@@ -16,17 +16,6 @@ can work as a trackpad and remote or as a Dock of big buttons (a bit like a Stre
 <img src="obrazky/6-ios6-to-ios12.png" width="49%" alt="iOS 6 to iOS 12">
 </p>
 
-## Windows
-
-There is also a version for Windows 10 and 11. Add `https://oldersidecar.github.io/OlderSidecar/windows/` as a source in Cydia (iOS 7+; on iOS 6 use `http://oldersidecar-windows.surge.sh/`) and install **Older Sidecar (Windows)**.
-
-<p align="center">
-<img src="obrazky/w1-older-sidecar-for-windows.png" width="49%" alt="Older Sidecar for Windows">
-<img src="obrazky/w2-touch.png" width="49%" alt="Touch">
-<img src="obrazky/w3-usb-or-wifi.png" width="49%" alt="USB or Wi-Fi">
-<img src="obrazky/w4-mac-or-windows.png" width="49%" alt="Mac or Windows">
-</p>
-
 ## Requirements
 
 - Mac with macOS 12.3 or later (Intel or Apple Silicon)
@@ -36,6 +25,7 @@ There is also a version for Windows 10 and 11. Add `https://oldersidecar.github.
 ## Install
 
 **iPad / iPhone:** add `http://oldersidecar.surge.sh/` as a source in Cydia (with http, not https, so that iOS 6 can reach it).
+In **Sileo** (for example iOS 15 with palera1n or Dopamine) add `https://oldersidecar.github.io/OlderSidecar/mac/`; on a rootless jailbreak install **Older Sidecar (iOS 15 rootless)**.
 Install **Older Sidecar** on iOS 6, **Older Sidecar (iOS 7–10)** or **Older Sidecar (iOS 11–12)** on newer devices.
 If you only have AppSync, install `OlderSidecar-iOS6.ipa`, `OlderSidecar-iOS7-10.ipa` or `OlderSidecar-iOS11-12.ipa` from [Releases](https://github.com/Oldersidecar/OlderSidecar/releases).
 
