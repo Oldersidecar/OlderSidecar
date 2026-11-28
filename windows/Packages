@@ -1,15 +1,15 @@
 Package: com.oldersidecar.win
-Version: 1.13.0-1
+Version: 1.13.1-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 6.0), firmware (<< 7.0), uikittools
 Conflicts: com.oldersidecar.win.ios7, com.oldersidecar.win.ios11
 Replaces: com.oldersidecar.win.ios7, com.oldersidecar.win.ios11
-Filename: debs/com.oldersidecar.win_1.13.0-1_iphoneos-arm.deb
-Size: 1441792
-MD5sum: 97d2efa9ebb669b57940436f645051be
-SHA1: ab54c602f2fb49a3606862d4667cb812f542a3d1
-SHA256: 6df7f003bc244f776f677a30d60ef6af06efc55857a0e70cf3d5abc34039d494
+Filename: debs/com.oldersidecar.win_1.13.1-1_iphoneos-arm.deb
+Size: 1441516
+MD5sum: 31ed5a483a6f2c65b28273ea106cf38c
+SHA1: c13c7f976d555684ee2d6322e3d63ed4d769f060
+SHA256: a5239aad080a77b957e71169de644cafbef698de07d776d9cea688301d615dbf
 Section: Windows
 Description: Version for Windows PCs (test): the PC's screen on an old iPad or iPhone over USB or Wi-Fi, with touch. Needs the free Older Sidecar app for Windows. For a Mac, install Older Sidecar instead.
 Author: Older Sidecar
@@ -19,17 +19,17 @@ Name: Older Sidecar (Windows)
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/windows/depictions/oldersidecar-win.json
 
 Package: com.oldersidecar.win.ios11
-Version: 1.13.0-1
+Version: 1.13.1-1
 Architecture: iphoneos-arm64
 Maintainer: Older Sidecar
 Depends: firmware (>= 15.0), firmware (<< 16.0), uikittools
 Conflicts: com.oldersidecar.win, com.oldersidecar.win.ios7
 Replaces: com.oldersidecar.win, com.oldersidecar.win.ios7
-Filename: debs/com.oldersidecar.win.ios11_1.13.0-1_iphoneos-arm64.deb
-Size: 215148
-MD5sum: 15d6f6ea3c3d3985d615f86a415ff1de
-SHA1: 72426a34abd712ec4720851bb5781dd4f7d0498a
-SHA256: 87dc7f718591216ed5d199888d5758135a189eb0819e233a1041d218ceb63228
+Filename: debs/com.oldersidecar.win.ios11_1.13.1-1_iphoneos-arm64.deb
+Size: 214964
+MD5sum: ef91a9baf4e374541a9819535078b13e
+SHA1: 980b234defb61781865616caab7bba8626a922af
+SHA256: 3e7fe44cf99681239fed01e2cbea792a841c23fddaddbf6df9c416b317378dc5
 Section: Windows
 Description: Version for Windows PCs (test): the PC's screen on an old iPad or iPhone over USB or Wi-Fi, with touch. Needs the free Older Sidecar app for Windows. For a Mac, install Older Sidecar instead.
 Author: Older Sidecar
@@ -39,17 +39,17 @@ Name: Older Sidecar (Windows, iOS 15 rootless)
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/windows/depictions/oldersidecar-win.json
 
 Package: com.oldersidecar.win.ios11
-Version: 1.13.0-1
+Version: 1.13.1-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 11.0), firmware (<< 16.0), uikittools
 Conflicts: com.oldersidecar.win, com.oldersidecar.win.ios7
 Replaces: com.oldersidecar.win, com.oldersidecar.win.ios7
-Filename: debs/com.oldersidecar.win.ios11_1.13.0-1_iphoneos-arm.deb
-Size: 214962
-MD5sum: 2a9567bb4c6e8424285ba46e1cc14d07
-SHA1: a2338d8b7f7dcaf7e533edcf249e7af6aa1ce78c
-SHA256: acd4d80282e7056cb5dddf979509aeb204c0568482044fe74de1b48e36b95031
+Filename: debs/com.oldersidecar.win.ios11_1.13.1-1_iphoneos-arm.deb
+Size: 214778
+MD5sum: 83fc73f2de6cca4522b4219de6baa196
+SHA1: 70b44d0de7a29f193fe970aec44c8cc64a22edb6
+SHA256: 35407b47f4b0b75dc6853555f1f3b73e3a21525531462fa5aede766c6e953aa0
 Section: Windows
 Description: Version for Windows PCs (test): the PC's screen on an old iPad or iPhone over USB or Wi-Fi, with touch. Needs the free Older Sidecar app for Windows. For a Mac, install Older Sidecar instead.
 Author: Older Sidecar
@@ -59,17 +59,17 @@ Name: Older Sidecar (Windows, iOS 11–15)
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/windows/depictions/oldersidecar-win.json
 
 Package: com.oldersidecar.win.ios7
-Version: 1.13.0-1
+Version: 1.13.1-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 7.0), firmware (<< 11.0), uikittools
 Conflicts: com.oldersidecar.win, com.oldersidecar.win.ios11
 Replaces: com.oldersidecar.win, com.oldersidecar.win.ios11
-Filename: debs/com.oldersidecar.win.ios7_1.13.0-1_iphoneos-arm.deb
-Size: 216152
-MD5sum: 7652f281993480806ee8834002aaea71
-SHA1: 078ba9950181fde4d0c962fc94ea23b928d70f4d
-SHA256: efa216b389290ecbaf35dd0ed6d215923ced1bc9f9d760a5981d76b9206152fb
+Filename: debs/com.oldersidecar.win.ios7_1.13.1-1_iphoneos-arm.deb
+Size: 215958
+MD5sum: 358d7dee7e44058e941ef040f2144b57
+SHA1: cd26d649fbee2fc008ace8726f36a40012b021d2
+SHA256: 7ad4b16597277a1636c9e0e8be664032e0c9bc63d362849ae4c410979cb2ed0b
 Section: Windows
 Description: Version for Windows PCs (test): the PC's screen on an old iPad or iPhone over USB or Wi-Fi, with touch. Needs the free Older Sidecar app for Windows. For a Mac, install Older Sidecar instead.
 Author: Older Sidecar
