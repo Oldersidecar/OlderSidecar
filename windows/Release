@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Older Sidecar for Windows – the PC's screen on an old iPad or iPhone
 MD5Sum:
- 9e34d557cce016db8d54f2f469a400a2 4104 Packages
- f250728e5b2dafdbf3500addb9e1ae4c 976 Packages.gz
- ea147641c35083a90fcb0cfa70b7a072 1119 Packages.bz2
- 8c804e6e3db2f098a78dadd9aa3dc934 1004 Packages.xz
+ f9f2277486193a4cc3278390f3265e42 4104 Packages
+ 948b764aa85839dfb095c2602842e4b6 972 Packages.gz
+ 2601a5a1bd26d96a18d89b249eda4a8b 1114 Packages.bz2
+ a4486bee8c4d0fa5cdcb146673448ab8 1008 Packages.xz
 SHA256:
- b526a69df1418dce5ff589f1a7c62fd22cfe9c46a9878785ffae194b06a1ebca 4104 Packages
- d180e8cc60dc7d232dcb0ea3d71bed051f859bdaa62c60bd74c5433c3cb782c4 976 Packages.gz
- 9394f4b6048534580c17b40536af7297fc6be0cedcf2fcfa866cc509ac8389ac 1119 Packages.bz2
- 4d9834670e521309385a541b9e11da4c1ff9cbdaee920f5b50330eaebf0806a0 1004 Packages.xz
+ 60e03243d9e60dccf028b83d45e70a21689042dc1caac5b5644911d4b50dd1db 4104 Packages
+ 683841e29a43183b04d11ea494d1fe2b41d1284f502be6e55e70f0027e55ff68 972 Packages.gz
+ c4381b10cd8700aa574d04e00eee03b469975a9827aa42da27ee3200670b21c4 1114 Packages.bz2
+ ab199d08032247840064d7c6a373d44f79b846ee751c78b31a16b573a737a0e7 1008 Packages.xz
