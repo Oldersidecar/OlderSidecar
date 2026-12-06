@@ -44,7 +44,7 @@ If you only have AppSync, install `OlderSidecar-iOS6.ipa`, `OlderSidecar-iOS7-10
 
 **Mac:**
 
-1. Download `OlderSidecar-1.14.1.dmg` from [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
+1. Download `OlderSidecar-1.14.2.dmg` from [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
    open it and drag Older Sidecar to Applications.
 2. The app is not notarized by Apple, so macOS blocks it the first time. Go to
    System Settings > Privacy & Security and click Open Anyway.
