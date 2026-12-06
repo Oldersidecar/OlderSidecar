@@ -32,6 +32,8 @@ Existuje i verze pro Windows 10 a 11. V Cydii přidej zdroj `https://oldersideca
 - Mac s macOS 12.3 nebo novějším (Intel i Apple Silicon)
 - iPad nebo iPhone s jailbreakem a iOS 6 až 12 (iPad 2, 3, 4, iPad mini, iPad Air, iPhone 4S, 5, 5c, 5s, 6, …)
 - USB kabel. Jde to i přes Wi-Fi, jakmile bylo zařízení jednou připojené kabelem (kabel je rychlejší).
+  Spojení přes Wi-Fi je šifrované (AES-256) a podepsané, takže nikdo na síti nevidí obraz ani psaný text a nemůže
+  Mac ovládat. Proto přes Wi-Fi musí mít novou verzi Mac (nebo PC) i appka na iPadu; kabel funguje i se starší.
 
 ## Instalace
 
@@ -42,7 +44,7 @@ Pokud máš jen AppSync, nainstaluj `OlderSidecar-iOS6.ipa`, `OlderSidecar-iOS7-
 
 **Mac:**
 
-1. Stáhni `OlderSidecar-1.12.1.dmg` z [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
+1. Stáhni `OlderSidecar-1.14.0.dmg` z [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
    otevři ho a přetáhni Older Sidecar do Aplikací.
 2. Aplikace není ověřená Applem, takže ji macOS poprvé zablokuje. V Nastavení systému >
    Soukromí a zabezpečení klikni na Přesto otevřít.

@@ -32,6 +32,8 @@ There is also a version for Windows 10 and 11. Add `https://oldersidecar.github.
 - Mac with macOS 12.3 or later (Intel or Apple Silicon)
 - Jailbroken iPad or iPhone on iOS 6 to 12 (iPad 2, 3, 4, iPad mini, iPad Air, iPhone 4S, 5, 5c, 5s, 6, …)
 - USB cable. Wi-Fi also works, once the device has been connected by cable (the cable is faster).
+  The Wi-Fi connection is encrypted (AES-256) and authenticated, so nobody on the network can see the picture or what
+  you type, or control the Mac. That is why Wi-Fi needs the new version on both the Mac (or PC) and the iPad; the cable also works with older ones.
 
 ## Install
 
@@ -42,7 +44,7 @@ If you only have AppSync, install `OlderSidecar-iOS6.ipa`, `OlderSidecar-iOS7-10
 
 **Mac:**
 
-1. Download `OlderSidecar-1.12.1.dmg` from [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
+1. Download `OlderSidecar-1.14.0.dmg` from [Releases](https://github.com/Oldersidecar/OlderSidecar/releases),
    open it and drag Older Sidecar to Applications.
 2. The app is not notarized by Apple, so macOS blocks it the first time. Go to
    System Settings > Privacy & Security and click Open Anyway.
