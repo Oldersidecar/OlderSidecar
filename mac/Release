@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Older Sidecar – mirror your Mac to an old iPad over USB
 MD5Sum:
- 95838f99ee842abf7a327f76514a417b 3951 Packages
- 7552760e08b944041b0d4a4423fd450e 974 Packages.gz
- 3a0e34a36c1def7ecf5184be81309bde 1133 Packages.bz2
- b6ad9f9752e79eb7426b24c8ac319e1a 1012 Packages.xz
+ 596e577b97236c1d6c7771cd3c69ed72 3951 Packages
+ 6b89dd2aad2aaad7abe8150562938829 974 Packages.gz
+ 34bab67554fca2269d4133efebdfba76 1132 Packages.bz2
+ 3f23dbebff07c8f5c7e5030796cb98b2 1008 Packages.xz
 SHA256:
- 232984f1e65ae47fb12ccc8de36b9de239121ab596c4c40d775f745d3ad7c0f5 3951 Packages
- dd48fd46fe2d02a024df2708c64d292ffd6498ca4af1f1ccd40ec44d386911d5 974 Packages.gz
- ae3019938129ab53ac2561af8e355a494d059bd0d0c911782419a8f36e24a7f2 1133 Packages.bz2
- 482d7423bd2d6a0e0204cea43a7e317a07322d1ba154162879d1bce746c10419 1012 Packages.xz
+ eb2cb156ef3dcdec6f00aa7d0cff858fba93c8f94ce95d6460828d81aba39933 3951 Packages
+ 0130b3a2fd7000a1179512bfe115f0a106195d236b83d901c9321b91bce6b72c 974 Packages.gz
+ 1b11f60e878a37f31f1c57bf06a0d0c9664b248ee941db9a9d5ce3e70dfae731 1132 Packages.bz2
+ c2388224d1a31ea02c762578dd43341b0563fbf1adee6802488a357d98e89b5a 1008 Packages.xz

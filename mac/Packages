@@ -1,15 +1,15 @@
 Package: com.oldersidecar
-Version: 1.14.3-1
+Version: 1.14.4-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 6.0), firmware (<< 7.0), uikittools
 Conflicts: com.oldersidecar.ios7, com.oldersidecar.ios11
 Replaces: com.oldersidecar.ios7, com.oldersidecar.ios11
-Filename: debs/com.oldersidecar_1.14.3-1_iphoneos-arm.deb
-Size: 1444620
-MD5sum: 7c036b101be61383ecbc62deb673f03b
-SHA1: 2dcae95bcc5d52fb553ac86abb364657ae7fb6be
-SHA256: 9ee0de781408697dda6e96b402f0f4a0ff0aeb8caf81c54dd0468bbd7afc5d59
+Filename: debs/com.oldersidecar_1.14.4-1_iphoneos-arm.deb
+Size: 1454800
+MD5sum: ad20358ce52a9970920801ce611b9578
+SHA1: 2832aea06222c0d39e440529cd60c3c90aba5d4c
+SHA256: 2b2baf83238bfe6eaf20534dd0ea9c3348ff1500d5f9247b0097470ddcd04967
 Section: macOS
 Description: Old iPad or iPhone + modern Mac over USB: the Mac's screen on the iPad, a trackpad and remote, or a Dock of big buttons that open apps and press shortcuts. Needs the free Older Sidecar app on the Mac.
 Author: Older Sidecar
@@ -19,17 +19,17 @@ Name: Older Sidecar
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/mac/depictions/oldersidecar.json
 
 Package: com.oldersidecar.ios11
-Version: 1.14.3-1
+Version: 1.14.4-1
 Architecture: iphoneos-arm64
 Maintainer: Older Sidecar
 Depends: firmware (>= 15.0), firmware (<< 16.0), uikittools
 Conflicts: com.oldersidecar, com.oldersidecar.ios7
 Replaces: com.oldersidecar, com.oldersidecar.ios7
-Filename: debs/com.oldersidecar.ios11_1.14.3-1_iphoneos-arm64.deb
-Size: 217778
-MD5sum: 5cb921f11a5a32ac43fece0c93cd3ce9
-SHA1: 006ebf22a1bd08aa13e51be74514515dfd8570dc
-SHA256: 2d9538f8463ebcbcdf8539ac4789748477c98a79c16ac751d3f7ca801a33375b
+Filename: debs/com.oldersidecar.ios11_1.14.4-1_iphoneos-arm64.deb
+Size: 226800
+MD5sum: d9d510d4d87460f34e6e7870421ea060
+SHA1: f451e8ddafa796aa373fb053fd2f3b6f8d4d5625
+SHA256: 6f30cd78d9c2ee58e030f9d5656d2b8fa708b0508962439a31c87936a6cf60b0
 Section: macOS
 Description: Old iPad or iPhone + modern Mac over USB: the Mac's screen on the iPad, a trackpad and remote, or a Dock of big buttons that open apps and press shortcuts. Needs the free Older Sidecar app on the Mac.
 Author: Older Sidecar
@@ -39,17 +39,17 @@ Name: Older Sidecar (iOS 15 rootless)
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/mac/depictions/oldersidecar.json
 
 Package: com.oldersidecar.ios11
-Version: 1.14.3-1
+Version: 1.14.4-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 11.0), firmware (<< 16.0), uikittools
 Conflicts: com.oldersidecar, com.oldersidecar.ios7
 Replaces: com.oldersidecar, com.oldersidecar.ios7
-Filename: debs/com.oldersidecar.ios11_1.14.3-1_iphoneos-arm.deb
-Size: 217594
-MD5sum: 4c988e6e72799edc9755b033cc24446a
-SHA1: 944e598f7cee77c49a6e491b28cc05f4f1f2d724
-SHA256: 8e2b90dd4771c2c2d92e8b86f9d8b606d9a11a0efafeb562412194e6f05277a0
+Filename: debs/com.oldersidecar.ios11_1.14.4-1_iphoneos-arm.deb
+Size: 226602
+MD5sum: 19cfea41072698609f75f534bc986b94
+SHA1: ba6e51c809f3a3c166bca2022b68fc69e13428e3
+SHA256: 6cd11acadd1760779e4e73f8b9402cb683588559667d083c06922f23f392ae25
 Section: macOS
 Description: Old iPad or iPhone + modern Mac over USB: the Mac's screen on the iPad, a trackpad and remote, or a Dock of big buttons that open apps and press shortcuts. Needs the free Older Sidecar app on the Mac.
 Author: Older Sidecar
@@ -59,17 +59,17 @@ Name: Older Sidecar (iOS 11–15)
 Sileodepiction: https://oldersidecar.github.io/OlderSidecar/mac/depictions/oldersidecar.json
 
 Package: com.oldersidecar.ios7
-Version: 1.14.3-1
+Version: 1.14.4-1
 Architecture: iphoneos-arm
 Maintainer: Older Sidecar
 Depends: firmware (>= 7.0), firmware (<< 11.0), uikittools
 Conflicts: com.oldersidecar, com.oldersidecar.ios11
 Replaces: com.oldersidecar, com.oldersidecar.ios11
-Filename: debs/com.oldersidecar.ios7_1.14.3-1_iphoneos-arm.deb
-Size: 218898
-MD5sum: 4bd76ef024bb87bf0446fdf03e92459e
-SHA1: b050e6808f56d0bb0be714f4329535d5420b8bdb
-SHA256: 8f47eee73952e09d38755847733086ab2064df7c61742313161ba6e8897c2221
+Filename: debs/com.oldersidecar.ios7_1.14.4-1_iphoneos-arm.deb
+Size: 229042
+MD5sum: 23e983e0db4674d949fb6724a58ced87
+SHA1: 73cf1523f661599f7e2dccbfb3548c45445a0ee8
+SHA256: f59edffc553662c3e98c9f20c13704cd02cfbad2f58f12b02a32c1f7260cf0a5
 Section: macOS
 Description: Old iPad or iPhone + modern Mac over USB: the Mac's screen on the iPad, a trackpad and remote, or a Dock of big buttons that open apps and press shortcuts. Needs the free Older Sidecar app on the Mac.
 Author: Older Sidecar
